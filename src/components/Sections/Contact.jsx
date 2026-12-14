@@ -47,7 +47,7 @@ export default function Contact() {
                 </div>
                 <div className="contact-link-text">
                   <h4>Email</h4>
-                  <span>tadjotadji76@gmail.com</span>
+                  <span>bouderba.tadjeddine@gmail.com</span>
                 </div>
               </a>
               <a href="https://discord.com/users/tadjeddine_bdrb" className="contact-link" target="_blank" rel="noopener noreferrer">
@@ -56,7 +56,7 @@ export default function Contact() {
                 </div>
                 <div className="contact-link-text">
                   <h4>Discord</h4>
-                  <span>tadjo.bd</span>
+                  <span>tadjeddine_bdrb</span>
                 </div>
               </a>
             </div>
