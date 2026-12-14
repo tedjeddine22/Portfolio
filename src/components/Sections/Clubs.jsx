@@ -6,28 +6,28 @@ export default function Clubs() {
       id: 'openminds',
       name: 'Open Minds Club',
       image: '/img/LogoOpenMindsClub.png',
-      role: 'Membre IT Actif',
+      role: 'Membre IT',
       description: "Promotion de la philosophie Libre et Open Source. Organisation d'événements, d'ateliers et de l'Install Party à l'USTHB."
     },
     {
       id: 'shellmates',
       name: 'Shellmates Club',
       image: '/img/shellmates logo.png',
-      role: 'Membre',
+      role: 'Development Membre',
       description: "Club de cybersécurité. Organisation de CTFs, du HackINI et promotion de la sécurité offensive et défensive."
     },
     {
       id: 'devup',
       name: 'Dev Up',
       image: '/img/dev up logo.jpg',
-      role: 'Membre (2024)',
+      role: 'cybersecurity Membre',
       description: "Communauté de développeurs focalisée sur le partage de connaissances en développement logiciel et nouvelles technologies."
     },
     {
       id: 'microclub',
       name: 'Micro Club',
       image: '/img/microclub.jpg',
-      role: 'Membre',
+      role: 'Community',
       description: "Club scientifique axé sur l'innovation technologique, la mécatronique et la robotique."
     }
   ];
